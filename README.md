@@ -2,8 +2,6 @@
 
 A simple tic-tac-toe game built following the [React official tutorial](https://react.dev/learn/tutorial-tic-tac-toe).
 
-> [🎮 PLAY GAME](https://tic-tac-toe-delta-ruby.vercel.app)
-
 ## Getting Started
 
 ### Installation
